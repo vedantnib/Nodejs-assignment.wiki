@@ -1,6 +1,6 @@
 ## Approach
 
-### Steps
+### <u>Steps</u>
 - The steps to development would start with requirement gathering which will be followed by a phase of requirements analysis.
 - The second step would be project specification and making a high-level design and architecture.
 - Once done with the high-level design, the features would be prioritized in order of relevance.
@@ -9,7 +9,7 @@
 - We will be following the microservice architecture for implementing the system.
 <br>
 
-### Solution Concept Generation
+### <u>Solution Concept Generation<u>
 For generating solution concepts, we would follow the Agile model:
 - Solution concept generation would start with identifying all the major functionalities.
 - Then we would proceed to decompose the system,
@@ -26,7 +26,7 @@ For generating solution concepts, we would follow the Agile model:
 - Testing for each independent module.
 <br>
 
-### Solution Performance Analysis
+### <u>Solution Performance Analysis </u>
 The performance of a solution would be analyzed using the below framework:
 - Sprint backlog - How many features were planned but could not be shipped for a sprint?
 - Lead time - how long it takes you to go from idea to delivered solution. 
@@ -35,7 +35,7 @@ The performance of a solution would be analyzed using the below framework:
 - Endpoint incidents - How many endpoints have experienced a break or virus?
 
 
-### Alternatives
+### <u>Alternatives </u>
 Other alternative patterns would be to follow one of the Software Development methodologies below:
 1. Waterfall model:
 2. Rapid Model
@@ -43,7 +43,7 @@ Other alternative patterns would be to follow one of the Software Development me
 4. Extreme Programming
 5. Feature-driven development
 
-### Best Alternative Decision
+### <u>Best Alternative Decision</u>
 - The best alternative would be decided based on the approach which takes the following factors into consideration:
 1. Fixed Requirements
 2. Rapid development in iterations
